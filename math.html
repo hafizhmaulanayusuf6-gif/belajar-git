@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Fitur Matematika</title>
+    <link rel="stylesheet" href="math.css">
+</head>
+<body>
+
+    <h1>Fitur Matematika</h1>
+
+    <div class="card">
+        <h2>Tabel Perkalian</h2>
+        <input type="number" id="number" placeholder="Masukkan angka">
+        <button id="generateBtn">Buat Tabel</button>
+        <pre id="output"></pre>
+    </div>
+
+    <div class="card">
+        <h2>Konversi Jarak</h2>
+        <input type="number" id="jarakInput" placeholder="Masukkan nilai">
+        <select id="jarakFrom">
+            <option value="m">Meter</option>
+            <option value="km">Kilometer</option>
+        </select>
+        →
+        <select id="jarakTo">
+            <option value="km">Kilometer</option>
+            <option value="m">Meter</option>
+        </select>
+
+        <button id="convertJarak">Konversi</button>
+        <p id="jarakResult"></p>
+    </div>
+
+    <div class="card">
+        <h2>Konversi Berat</h2>
+        <input type="number" id="beratInput" placeholder="Masukkan nilai">
+        <select id="beratFrom">
+            <option value="kg">Kilogram</option>
+            <option value="g">Gram</option>
+        </select>
+        →
+        <select id="beratTo">
+            <option value="g">Gram</option>
+            <option value="kg">Kilogram</option>
+        </select>
+
+        <button id="convertBerat">Konversi</button>
+        <p id="beratResult"></p>
+    </div>
+
+    <a href="dashboard.html" class="btn">Kembali ke Dashboard</a>
+
+    <script src="math.js"></script>
+</body>
+</html>
