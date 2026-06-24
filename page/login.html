@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Login Page</title>
+    <link rel="stylesheet" href="/style/style.css">
+</head>
+<body>
+    
+    <div class="container" id="formContainer">
+        <!-- LOGIN BOX -->
+        <div id="loginBox">
+            <h2>Login</h2>
+            <form id="loginForm">
+                <input class="input" type="text" id="loginUsername" placeholder="Username" required>
+                <input class="input" type="password" id="loginPassword" placeholder="Password" required>
+                <button class="btn" type="submit">Sig In</button>
+                <hr>
+            </form>
+            <p id="loginMessage"></p>
+            <p class="toggle-text">
+                New here? <a href="#" id="showRegister">Register</a>
+            </p>
+        </div>
+    
+        <!-- REGISTER BOX (awalnya tersembunyi) -->
+        <div id="registerBox" style="display: none;">
+            <h2>Register</h2>
+            <form id="registerForm">
+                <input class="input" type="text" id="regUsername" placeholder="Username" required>
+                <input class="input" type="password" id="regPassword" placeholder="Password" required>
+                <input class="input" type="password" id="regConfirm" placeholder="Confirm Password" required>
+                <button class="btn" type="submit">Buat Akun</button>
+            </form>
+            <p id="registerMessage"></p>
+            <p class="toggle-text">
+                Already have account? <a href="#" id="showLogin">Login</a>
+            </p>
+        </div>
+    </div>
+
+    <script src="/javascript/script.js"></script>
+</body>
+</html>

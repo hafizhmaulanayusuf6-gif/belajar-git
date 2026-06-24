@@ -1,0 +1,74 @@
+Body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial;
+    background: #4FB3F6;
+}
+
+hr {
+    border: none;
+    height: 0.1rem;
+    background-color: #807a7a;
+    width: 80%;
+}
+
+
+.container {
+    width: 300px;
+    height: 20rem;
+    padding: 20px;
+    background-color: white; 
+    margin: 100px auto;
+    border-radius: 10px;
+    box-shadow: 5px 5px 10px rgba(0,0,0,0.3), inset 0px 0px 5px rgba(255,255,255,0.5);
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 10px;
+    border: 1px solid #aaa;
+}
+
+.btn {
+    width: 97%;
+    padding: 10px;
+    background: linear-gradient(160deg, #4FB3F6 0%, #108EE9 100%);
+    box-shadow: 5px 5px 10px rgba(0,0,0,0.3), inset 0px 0px 5px rgba(255,255,255,0.5);
+    border: none;
+    border-radius: 10px;
+    color: #fff;
+    font-weight: bold;
+}
+
+button:hover {
+    background: rgb(8, 101, 194);
+    font-weight: normal;
+}
+
+#message {
+    margin-top: 10px;
+    color: red;
+    font-weight: bold;
+}
+
+.toggle-text {
+    margin-top: 15px;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.toggle-text a {
+    color: royalblue;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.toggle-text a:hover {
+    text-decoration: underline;
+}
